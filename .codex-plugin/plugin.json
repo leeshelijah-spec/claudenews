@@ -1,0 +1,7 @@
+{
+  "name": "claudenews-codex",
+  "version": "0.1.0",
+  "description": "Show lightweight developer news between Codex work turns while preserving the existing Claude Code plugin.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
